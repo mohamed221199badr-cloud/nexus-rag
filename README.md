@@ -1,22 +1,7 @@
-# Nexus RAG Engine
+# Nexus RAG
 
-A general, domain-agnostic RAG engine: upload any document, ask a question in
-Arabic or English, and get an answer that points back to the exact place in the
-source, or an explicit "I could not find it".
+Nexus RAG is a project to build a reusable, domain-agnostic retrieval-augmented generation (RAG) engine that other applications can plug into. The goal is to let an application provide its own documents and get answers grounded in relevant passages from those documents.
 
-Retrieval here is treated as evidence, not as a prompt trick: every answer
-carries citations, and a question the documents do not support is refused
-instead of guessed.
+The engine will handle document ingestion, indexing, retrieval, and answer generation. The host application will decide who can access which documents and own the user interface, business rules, and workflows. Nexus RAG will not be a standalone chatbot or encode rules for any one domain.
 
-This repository is being built in small reviewed units. Unit 1 is the skeleton
-only: packaging, layout, and the three commands below. No RAG logic yet.
-
-## Run
-
-```bash
-make install   # editable install plus dev tools (pytest, ruff, mypy)
-make lint      # ruff check + mypy
-make test      # pytest
-```
-
-Requires Python 3.10 or newer. Runtime dependencies: none.
+The repository is being rebuilt from scratch. The book and the code will grow together, one chapter at a time. The engine described above is the goal, not an implementation available in this branch today.
